@@ -19,3 +19,12 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
 .sidebar div.author__avatar>img{display:block;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;padding:0!important;border:0!important;object-fit:cover;object-position:center 20%;border-radius:0}
 @media(min-width:925px){#main>.sidebar{width:260px;max-width:260px;padding-right:20px}#main>.page,#main>.archive{float:right;width:calc(100% - 280px);padding-left:0;padding-right:0}}
 @media(max-width:924px){.sidebar div.author__avatar{width:150px;height:150px;margin-bottom:12px}.sidebar .author__content{display:block;padding-left:0}.sidebar .author__bio{font-size:17px}}
+
+/* Align the portrait and page heading in the same desktop grid row. */
+@media(min-width:925px){
+  #main{display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:20px;align-items:start}
+  #main>.sidebar{position:sticky;top:2rem;float:none;width:260px;max-width:260px;height:auto;max-height:calc(100vh - 4rem);margin-top:0;padding-top:0;box-sizing:border-box}
+  #main>.page,#main>.archive{float:none;width:100%;min-width:0;margin-top:0;padding-top:0}
+  #main>.page .page__title{margin-top:0}
+  .sidebar div.author__avatar{margin-left:0}
+}
