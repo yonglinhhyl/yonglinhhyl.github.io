@@ -34,14 +34,14 @@ The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site
 
 ## Background
 
-<div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Northwestern University</strong><em style="margin-left:auto;text-align:right;">September 2024–present</em></div>
-Doctor of Philosophy, Linguistics · Evanston, IL
+<div class="cv-entry-row"><span><strong>Northwestern University</strong></span><span class="cv-entry-right"><em>September 2024–present</em></span></div>
+<div class="cv-entry-row"><span>Doctor of Philosophy, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div>
 
-<div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Northwestern University</strong><em style="margin-left:auto;text-align:right;"> September 2024–December 2026</em></div>
-Master’s degree, Linguistics · Evanston, IL
+<div class="cv-entry-row"><span><strong>Northwestern University</strong></span><span class="cv-entry-right"><em>September 2024–December 2026</em></span></div>
+<div class="cv-entry-row"><span>Master’s degree, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div>
 
-<div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Mount Holyoke College</strong><em style="margin-left:auto;text-align:right;">September 2020–December 2023</em></div>
-Bachelor of Arts, Psychology & Computer Science · South Hadley, MA<br>
+<div class="cv-entry-row"><span><strong>Mount Holyoke College</strong></span><span class="cv-entry-right"><em>September 2020–December 2023</em></span></div>
+<div class="cv-entry-row"><span>Bachelor of Arts, Psychology & Computer Science</span><span class="cv-entry-right">South Hadley, MA</span></div>
 GPA: 3.98/4.0 · Magna cum laude
 
 
