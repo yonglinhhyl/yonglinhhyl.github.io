@@ -54,7 +54,7 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
 @media(max-width:924px){.sidebar .author__urls{width:150px;max-width:100%}}
 
 /* Shared CV-style rows: titles at left, dates and locations at right. */
-.cv-entry-row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.2rem 1rem;width:100%}
-.cv-entry-row>span:first-child{min-width:0;flex:1 1 18rem}
-.cv-entry-row .cv-entry-right{flex:0 1 auto;margin-left:auto;text-align:right}
+.page__content .cv-entry-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:1rem;width:100%;box-sizing:border-box}
+.page__content .cv-entry-row>span:first-child{min-width:0}
+.page__content .cv-entry-row .cv-entry-right{margin-left:0;text-align:right;justify-self:end}
 .cv-entry-row+.cv-entry-row{margin-top:0.15rem}
