@@ -8,6 +8,11 @@ redirect_from:
   - /about.html
 ---
 
+<div class="academic-name-details" style="margin: -0.25rem 0 1.5rem;">
+  <p lang="zh-Hans" style="margin: 0 0 0.35rem; font-size: 1.25rem; line-height: 1.5;">黄咏霖</p>
+  <p style="margin: 0; font-size: 0.9rem; line-height: 1.6;">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p>
+</div>
+
 <p class="academic-kicker">LINGUISTICS · NORTHWESTERN UNIVERSITY</p>
 <p class="academic-lead">Understanding variation and sound change in Cantonese.</p>
 
