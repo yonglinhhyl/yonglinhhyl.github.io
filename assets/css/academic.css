@@ -58,3 +58,25 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
 .page__content .cv-entry-row>span:first-child{min-width:0}
 .page__content .cv-entry-row .cv-entry-right{margin-left:0;text-align:right;justify-self:end}
 .cv-entry-row+.cv-entry-row{margin-top:0.15rem}
+
+/* Compact bilingual name block and retain a modest gap between degrees. */
+.page:has(.academic-name-details) .page__title{margin-bottom:0.25rem}
+.academic-name-details{margin:0 0 0.8rem}
+.page__content .academic-name-details p{margin:0!important}
+.academic-chinese-name{font-size:1.25rem;line-height:1.25}
+.academic-name-reading{font-size:0.9rem;line-height:1.35;margin-top:0.15rem!important}
+.education-entry{margin:0 0 0.9rem}
+.education-entry .cv-entry-row{line-height:1.45}
+.education-entry .cv-entry-row+.cv-entry-row{margin-top:0.12rem}
+.education-entry p{margin:0.12rem 0 0!important}
+.education-entry:last-child{margin-bottom:0}
+/* Manual dark mode must work independently of the operating system theme. */
+html[data-theme="dark"]{--academic-ink:#ececf3;--academic-purple:#c8b3f5}
+html[data-theme="dark"] .page__title,html[data-theme="dark"] .academic-lead{color:#ececf3}
+html[data-theme="dark"] .academic-kicker{color:#c8b3f5}
+html[data-theme="dark"] a{color:#c8b3f5}
+html[data-theme="dark"] a:hover{color:#e3d7ff}
+html[data-theme="dark"] .page__content h2{border-color:#51485f}
+html[data-theme="dark"] .page__footer{background:#20212a;border-color:#45404f;color:#d7d7e0}
+html[data-theme="dark"] .academic-actions .btn{background:#30263f;color:#e6d9ff;border-color:#695085}
+html[data-theme="dark"] .academic-actions .btn--primary{background:#6e43a3;color:#fff}
