@@ -80,3 +80,7 @@ html[data-theme="dark"] .page__content h2{border-color:#51485f}
 html[data-theme="dark"] .page__footer{background:#20212a;border-color:#45404f;color:#d7d7e0}
 html[data-theme="dark"] .academic-actions .btn{background:#30263f;color:#e6d9ff;border-color:#695085}
 html[data-theme="dark"] .academic-actions .btn--primary{background:#6e43a3;color:#fff}
+
+/* Keep section divider lines visible in dark mode. */
+html[data-theme="dark"] .page__content h2{border-bottom:1px solid #a59ab8}
+html[data-theme="dark"] hr{border-color:#a59ab8}
