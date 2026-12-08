@@ -10,9 +10,7 @@ redirect_from:
 
 <div class="academic-name-details" style="margin: -0.25rem 0 1.5rem;">
   <p lang="zh-Hans" style="margin: 0 0 0.35rem; font-size: 1.25rem; line-height: 1.5;">黄咏霖</p>
-  <p style="margin: 0; font-size: 0.9rem; line-height: 1.6;">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p>
-</div>
-
+  <p style="margin: 0; font-size: 0.9rem; line-height: 1.6;">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p></div>
 <p class="academic-kicker">LINGUISTICS · NORTHWESTERN UNIVERSITY</p>
 
 Hi there, I’m Yonglin Huang. I’m a third-year PhD student in the Department of Linguistics at Northwestern University, working with [Dr. Ann Bradlow](https://sites.northwestern.edu/annbradlow/) and a member of the [Speech Communication Research Group](https://sites.northwestern.edu/scrg/).
@@ -21,9 +19,6 @@ My research explores language variation and change, with a particular interest i
 
 My recently completed qualifying paper examines the syllable-initial /n/–/l/ merger in Guangzhou Cantonese, focusing on variation in the realization of these sounds across speakers and linguistic contexts. As part of this project, I developed a Guangzhou Cantonese corpus, which I plan to make publicly available. (Stay tuned for updates!) I also compare these patterns with those documented in Hong Kong Cantonese to situate the Guangzhou findings within the broader context of variation and sound change across Cantonese varieties. I plan to present this project at the upcoming [30th International Conference on Yue Dialects](https://www.cuhk.edu.hk/ics/clrc/yue30/index_en.html) on 12/19/2026.
 
-## Contact
-
-The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 ## Research interests
 
@@ -35,14 +30,18 @@ The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site
 ## Background
 
 <div class="cv-entry-row"><span><strong>Northwestern University</strong></span><span class="cv-entry-right"><em>September 2024–present</em></span></div>
-<div class="cv-entry-row"><span>Doctor of Philosophy, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div>
+<div class="cv-entry-row"><span>Doctor of Philosophy, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div> <br>
 
 <div class="cv-entry-row"><span><strong>Northwestern University</strong></span><span class="cv-entry-right"><em>September 2024–December 2026</em></span></div>
 <div class="cv-entry-row"><span>Master’s degree, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div>
+<br>
 
 <div class="cv-entry-row"><span><strong>Mount Holyoke College</strong></span><span class="cv-entry-right"><em>September 2020–December 2023</em></span></div>
 <div class="cv-entry-row"><span>Bachelor of Arts, Psychology & Computer Science</span><span class="cv-entry-right">South Hadley, MA</span></div>
 GPA: 3.98/4.0 · Magna cum laude
 
+## Contact
+
+The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 
