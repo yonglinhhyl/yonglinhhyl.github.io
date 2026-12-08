@@ -13,6 +13,9 @@ redirect_from:
 PhD student, Linguistics<br>
 Advisor: [Ann Bradlow](https://sites.northwestern.edu/annbradlow/)
 
+**Northwestern University** · 2024–2026<br>
+Master’s degree, Linguistics
+
 **Mount Holyoke College** · September 2020–December 2023<br>
 BA, Psychology & Computer Science · Magna cum laude<br>
 GPA: 3.98/4.0
