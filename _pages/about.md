@@ -16,11 +16,11 @@ redirect_from:
 <p class="academic-kicker">LINGUISTICS · NORTHWESTERN UNIVERSITY</p>
 <p class="academic-lead">Understanding variation and sound change in Cantonese.</p>
 
-I am a PhD student in the [Department of Linguistics at Northwestern University](https://linguistics.northwestern.edu/), advised by [Ann Bradlow](https://sites.northwestern.edu/annbradlow/). I am part of the [Speech Communication Research Group](https://sites.northwestern.edu/scrg/).
+Hi there, I’m Yonglin Huang. I’m a third-year PhD student in the Department of Linguistics at Northwestern University, working with [Dr. Ann Bradlow](https://sites.northwestern.edu/annbradlow/) and a member of the [Speech Communication Research Group](https://sites.northwestern.edu/scrg/).
 
-My research focuses on **Cantonese phonetics, sociophonetic variation, and sound change**, particularly in Guangzhou Cantonese. I am interested in how speech sounds vary across speakers and linguistic contexts, and how these patterns inform our understanding of changing sound systems.
+My research explores language variation and change, with a particular interest in how language contact shapes sound patterns. As a native speaker of Cantonese from Guangzhou, I'm especially interested in phonetic variation across varieties of Cantonese in China and across generations, and the factors that shape this variation. I'm also interested in Cantonese-speaking communities overseas, and in how their sound patterns develop through contact with other languages while maintaining connections with varieties of Cantonese spoken in China.
 
-My current work examines the **syllable-initial /n/–/l/ merger in Guangzhou Cantonese**, combining corpus analysis, phonetic annotation, and manual verification of automatically aligned speech. I also consider how patterns in Guangzhou relate to those documented in Hong Kong Cantonese.
+My recently completed qualifying paper examines the syllable-initial /n/–/l/ merger in Guangzhou Cantonese, focusing on variation in the realization of these sounds across speakers and linguistic contexts. As part of this project, I developed a Guangzhou Cantonese corpus, which I plan to make publicly available. (Stay tuned for updates!) I also compare these patterns with those documented in Hong Kong Cantonese to situate the Guangzhou findings within the broader context of variation and sound change across Cantonese varieties. I plan to present this project at the upcoming 30th International Conference on Yue Dialects on December 19.
 
 <div class="academic-actions">
 <a class="btn btn--primary" href="{{ '/research/' | relative_url }}">Explore my research</a>
