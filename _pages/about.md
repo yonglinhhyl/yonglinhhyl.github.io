@@ -37,7 +37,7 @@ The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site
 <div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Northwestern University</strong><em style="margin-left:auto;text-align:right;">September 2024–present</em></div>
 Doctor of Philosophy, Linguistics · Evanston, IL
 
-<div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Northwestern University</strong><em style="margin-left:auto;text-align:right;">2024–2026</em></div>
+<div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Northwestern University</strong><em style="margin-left:auto;text-align:right;"> September 2024–December 2026</em></div>
 Master’s degree, Linguistics · Evanston, IL
 
 <div class="education-heading" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem 1rem;"><strong>Mount Holyoke College</strong><em style="margin-left:auto;text-align:right;">September 2020–December 2023</em></div>
