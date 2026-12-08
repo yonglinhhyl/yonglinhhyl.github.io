@@ -31,3 +31,5 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
 
 .sidebar .author__urls li,.sidebar .author__urls li a{font-size:20px;line-height:1.65}
 .sidebar .author__urls li{margin-bottom:0.45rem}
+
+@media(min-width:925px){#main>.sidebar{padding-top:0!important;margin-top:0!important}}
