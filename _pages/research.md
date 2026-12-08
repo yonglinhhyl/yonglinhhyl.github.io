@@ -41,16 +41,6 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 - Designed and coded an online questionnaire using FindingFive and recruited 33 participants.
 - Found a consistent impact of F0 and an effect of dialect background on Chinese accent identification.
 
-### Cultural Differences in Personality: Language Effects on NEO-FFI Scores in Chinese–English Bilinguals
-
-<div class="cv-entry-row"><span>Smith College · Core member</span><span class="cv-entry-right"><em>January–May 2022</em></span></div>
-<div class="cv-entry-row"><span>Supervisor: Katherine H. Clemans</span><span class="cv-entry-right">Northampton, MA</span></div>
-
-- Investigated whether Chinese–English bilinguals' extraversion scores on the NEO-FFI differed depending on questionnaire language.
-- Conducted literature reviews on context switching and cultural frame switching in bilinguals and co-authored the research proposal and IRB application.
-- Designed a study survey using Qualtrics and recruited over 200 participants online.
-- Analyzed data using SPSS and compiled the results into a research paper.
-- Found a significant mean difference between Chinese and English versions of NEO-FFI scores among participants.
 
 ## Research links
 
