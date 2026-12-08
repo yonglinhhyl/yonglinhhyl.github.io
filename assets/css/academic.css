@@ -33,3 +33,15 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
 .sidebar .author__urls li{margin-bottom:0.45rem}
 
 @media(min-width:925px){#main>.sidebar{padding-top:0!important;margin-top:0!important}}
+
+/* Compact desktop profile; scroll with the document rather than in a panel. */
+@media(min-width:925px){
+  #main{grid-template-columns:240px minmax(0,1fr)}
+  #main>.sidebar{position:static!important;width:240px;max-width:240px;height:auto!important;max-height:none!important;overflow:visible!important;padding-right:16px}
+  .sidebar div.author__avatar{width:185px;height:185px}
+  .sidebar .author__name{font-size:1.15rem;margin-top:0.6rem;margin-bottom:0.35rem}
+  .sidebar .author__bio{font-size:16px;line-height:1.45;margin-top:0.35rem;margin-bottom:0.7rem}
+  .sidebar .author__urls{margin-top:0.5rem}
+  .sidebar .author__urls li,.sidebar .author__urls li a{font-size:17px;line-height:1.45}
+  .sidebar .author__urls li{margin-bottom:0.3rem}
+}
