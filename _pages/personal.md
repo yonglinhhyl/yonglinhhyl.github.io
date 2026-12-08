@@ -5,6 +5,6 @@ permalink: /personal/
 author_profile: true
 ---
 
-## My cat
+## Research Assistant
 
-A little corner of my website for my cat. Photos coming soon!
+Meet my research assistant. Photos coming soon!
