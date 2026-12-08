@@ -19,33 +19,30 @@ Hi there, I’m Yonglin Huang. I’m a third-year PhD student in the Department 
 
 My research explores language variation and change, with a particular interest in how language contact shapes sound patterns. As a native speaker of Cantonese from Guangzhou, I'm especially interested in phonetic variation across varieties of Cantonese in China and across generations, and the factors that shape this variation. I'm also interested in Cantonese-speaking communities overseas, and in how their sound patterns develop through contact with other languages while maintaining connections with varieties of Cantonese spoken in China.
 
-My recently completed qualifying paper examines the syllable-initial /n/–/l/ merger in Guangzhou Cantonese, focusing on variation in the realization of these sounds across speakers and linguistic contexts. As part of this project, I developed a Guangzhou Cantonese corpus, which I plan to make publicly available. (Stay tuned for updates!) I also compare these patterns with those documented in Hong Kong Cantonese to situate the Guangzhou findings within the broader context of variation and sound change across Cantonese varieties. I plan to present this project at the upcoming [30th International Conference on Yue Dialects](https://www.cuhk.edu.hk/ics/clrc/yue30/index_en.html) on December 19.
-
-<div class="academic-actions">
-<a class="btn btn--primary" href="{{ '/research/' | relative_url }}">Explore my research</a>
-<a class="btn" href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>
-<a class="btn" href="mailto:{{ site.author.email }}">Get in touch</a>
-</div>
-
-## Research interests
-
-- Cantonese phonetics and phonology
-- Sociophonetic variation and sound change
-- Speech production and perception
-- Corpus-based and experimental approaches to language
-
-## Background
-
-**Northwestern University** · September 2024–present<br>
-Doctor of Philosophy, Linguistics · Evanston, IL
-
-**Northwestern University** · 2024–2026<br>
-Master’s degree, Linguistics · Evanston, IL
-
-**Mount Holyoke College** · September 2020–December 2023<br>
-Bachelor of Arts, Psychology & Computer Science · South Hadley, MA<br>
-GPA: 3.98/4.0 · Magna cum laude
+My recently completed qualifying paper examines the syllable-initial /n/–/l/ merger in Guangzhou Cantonese, focusing on variation in the realization of these sounds across speakers and linguistic contexts. As part of this project, I developed a Guangzhou Cantonese corpus, which I plan to make publicly available. (Stay tuned for updates!) I also compare these patterns with those documented in Hong Kong Cantonese to situate the Guangzhou findings within the broader context of variation and sound change across Cantonese varieties. I plan to present this project at the upcoming [30th International Conference on Yue Dialects](https://www.cuhk.edu.hk/ics/clrc/yue30/index_en.html) on 12/19/2026.
 
 ## Contact
 
 The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+
+## Research interests
+
+- Speech production and perception
+- Cantonese phonetics and phonology
+- Language contact and sound change
+
+
+## Background
+
+**Northwestern University** · <p align="right">_September 2024–present_</p><br>
+Doctor of Philosophy, Linguistics · Evanston, IL
+
+**Northwestern University** · _2024–2026_<br>
+Master’s degree, Linguistics · Evanston, IL
+
+**Mount Holyoke College** · _September 2020–December 2023_<br>
+Bachelor of Arts, Psychology & Computer Science · South Hadley, MA<br>
+GPA: 3.98/4.0 · Magna cum laude
+
+
+
