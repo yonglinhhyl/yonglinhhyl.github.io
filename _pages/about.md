@@ -37,13 +37,12 @@ My recently completed qualifying paper examines the syllable-initial /n/–/l/ m
 
 ## Background
 
-Before joining Northwestern in September 2024, I studied Psychology and Computer Science at **Mount Holyoke College**, graduating magna cum laude in December 2023. My earlier research explored Chinese regional accent perception and bilingual language processing.
+**Northwestern University** · September 2024–present<br>
+Doctor of Philosophy, Linguistics · Evanston, IL
 
-## Academic community
-
-- **Advisor:** [Ann Bradlow](https://sites.northwestern.edu/annbradlow/)
-- **Lab:** [Speech Communication Research Group](https://sites.northwestern.edu/scrg/)
-- **Department:** [Northwestern Linguistics](https://linguistics.northwestern.edu/)
+**Mount Holyoke College** · September 2020–December 2023<br>
+Bachelor of Arts, Psychology & Computer Science · South Hadley, MA<br>
+GPA: 3.98/4.0 · Magna cum laude
 
 ## Contact
 
