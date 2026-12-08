@@ -8,9 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-<div class="academic-name-details" style="margin: -0.25rem 0 1.5rem;">
-  <p lang="zh-Hans" style="margin: 0 0 0.35rem; font-size: 1.25rem; line-height: 1.5;">黄咏霖</p>
-  <p style="margin: 0; font-size: 0.9rem; line-height: 1.6;">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p></div>
+<div class="academic-name-details">
+  <p class="academic-chinese-name" lang="zh-Hans">黄咏霖</p>
+  <p class="academic-name-reading">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p>
+</div>
 <p class="academic-kicker">LINGUISTICS · NORTHWESTERN UNIVERSITY</p>
 
 Hi there, I’m Yonglin Huang. I’m a third-year PhD student in the Department of Linguistics at Northwestern University, working with [Dr. Ann Bradlow](https://sites.northwestern.edu/annbradlow/) and a member of the [Speech Communication Research Group](https://sites.northwestern.edu/scrg/).
@@ -29,16 +30,21 @@ My recently completed qualifying paper examines the syllable-initial /n/–/l/ m
 
 ## Background
 
+<div class="education-entry">
 <div class="cv-entry-row"><span><strong>Northwestern University</strong></span><span class="cv-entry-right"><em>September 2024–present</em></span></div>
-<div class="cv-entry-row"><span>Doctor of Philosophy, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div> <br>
+<div class="cv-entry-row"><span>Doctor of Philosophy, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div>
+</div>
 
+<div class="education-entry">
 <div class="cv-entry-row"><span><strong>Northwestern University</strong></span><span class="cv-entry-right"><em>September 2024–December 2026</em></span></div>
 <div class="cv-entry-row"><span>Master’s degree, Linguistics</span><span class="cv-entry-right">Evanston, IL</span></div>
-<br>
+</div>
 
+<div class="education-entry">
 <div class="cv-entry-row"><span><strong>Mount Holyoke College</strong></span><span class="cv-entry-right"><em>September 2020–December 2023</em></span></div>
 <div class="cv-entry-row"><span>Bachelor of Arts, Psychology & Computer Science</span><span class="cv-entry-right">South Hadley, MA</span></div>
 GPA: 3.98/4.0 · Magna cum laude
+</div>
 
 ## Contact
 
