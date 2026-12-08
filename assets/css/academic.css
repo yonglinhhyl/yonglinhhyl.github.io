@@ -84,3 +84,9 @@ html[data-theme="dark"] .academic-actions .btn--primary{background:#6e43a3;color
 /* Keep section divider lines visible in dark mode. */
 html[data-theme="dark"] .page__content h2{border-bottom:1px solid #a59ab8}
 html[data-theme="dark"] hr{border-color:#a59ab8}
+
+/* Continuation lines align with text, not the icon column. */
+.sidebar .author__urls li>a{display:grid;grid-template-columns:1.2em minmax(0,1fr);column-gap:0.45em;align-items:baseline}
+.sidebar .author__urls .author__detail-text{min-width:0}
+.sidebar .author__urls li i{width:1.2em;margin:0;padding:0;text-align:center}
+@media(min-width:1024px){.sidebar .author__urls li.author__desktop{display:grid;grid-template-columns:1.2em minmax(0,1fr);column-gap:0.45em;align-items:baseline}}
