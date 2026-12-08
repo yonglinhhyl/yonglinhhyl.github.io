@@ -19,28 +19,41 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 
 **Approaches:** speech corpora, phonetic annotation, acoustic analysis, and manual validation.
 
-## Earlier research
+## Research experience
 
-### Chinese regional accent perception
+### Undergraduate Research Assistant, Bilingualism, Mind, and Brain Lab
 
-**Mount Holyoke College · January–May 2023**<br>
-Supervisor: Mara Breen
-
-I studied the contribution of segmental and prosodic information to the perception of Chinese regional accents. The project involved preparing speech stimuli in Praat and implementing an online experiment using FindingFive.
-
-### Bilingual language processing
-
-**Bilingualism, Mind, and Brain Lab, UC Irvine · June 2023–May 2024**<br>
+**June 2023–May 2024 · Irvine, CA**<br>
+School of Education, University of California, Irvine<br>
 Principal investigator: Judith Kroll
 
-As an undergraduate research assistant, I contributed to projects on heritage-speaker language switching and lexical entrainment in Chinese–English bilinguals, including literature review, speech-data coding, and phonetic annotation.
+- Researched heritage-speaker language switching and lexical entrainment in Chinese–English bilinguals with PhD students.
+- Conducted literature reviews on lexical entrainment and language switching.
+- Cleaned and coded data from picture naming, verbal fluency, and picture matching and naming tasks for over 30 participants using Audacity, Excel, and Praat.
+- Completed phonetic analysis training, including IPA transcription of Spanish recordings and annotation in Praat.
 
-### Language and personality in bilinguals
+### The Influence of Segmental and Prosodic Information on the Perception of Chinese Regional Accents
 
-**Smith College · January–May 2022**<br>
+**January–May 2023 · South Hadley, MA**<br>
+Mount Holyoke College · Core member<br>
+Supervisor: Mara Breen
+
+- Conducted literature reviews of over 20 research articles and co-authored the research proposal and IRB application.
+- Recruited volunteers to record experimental materials and processed recordings into audio stimuli using Praat.
+- Designed and coded an online questionnaire using FindingFive and recruited 33 participants.
+- Found a consistent impact of F0 and an effect of dialect background on Chinese accent identification.
+
+### Cultural Differences in Personality: Language Effects on NEO-FFI Scores in Chinese–English Bilinguals
+
+**January–May 2022 · Northampton, MA**<br>
+Smith College · Core member<br>
 Supervisor: Katherine H. Clemans
 
-I contributed to a project investigating whether Chinese–English bilinguals' personality questionnaire responses differed across questionnaire languages, using Qualtrics for data collection and SPSS for analysis.
+- Investigated whether Chinese–English bilinguals' extraversion scores on the NEO-FFI differed depending on questionnaire language.
+- Conducted literature reviews on context switching and cultural frame switching in bilinguals and co-authored the research proposal and IRB application.
+- Designed a study survey using Qualtrics and recruited over 200 participants online.
+- Analyzed data using SPSS and compiled the results into a research paper.
+- Found a significant mean difference between Chinese and English versions of NEO-FFI scores among participants.
 
 ## Research links
 
