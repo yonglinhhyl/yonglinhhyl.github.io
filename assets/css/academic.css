@@ -45,3 +45,10 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
   .sidebar .author__urls li,.sidebar .author__urls li a{font-size:17px;line-height:1.45}
   .sidebar .author__urls li{margin-bottom:0.3rem}
 }
+
+/* Keep contact details within the portrait width. */
+.sidebar .author__urls{box-sizing:border-box}
+.sidebar .author__urls li,.sidebar .author__urls li a{font-size:15px;line-height:1.5;white-space:normal;overflow-wrap:break-word}
+.sidebar .author__urls li{margin-bottom:0.3rem}
+@media(min-width:925px){.sidebar .author__urls-wrapper,.sidebar .author__urls{width:185px;max-width:100%}}
+@media(max-width:924px){.sidebar .author__urls{width:150px;max-width:100%}}
