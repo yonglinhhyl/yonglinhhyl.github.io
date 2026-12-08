@@ -1,64 +1,54 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Curriculum vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+**Northwestern University** · September 2024–present<br>
+PhD student, Linguistics<br>
+Advisor: [Ann Bradlow](https://sites.northwestern.edu/annbradlow/)
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Mount Holyoke College** · September 2020–December 2023<br>
+BA, Psychology & Computer Science · Magna cum laude<br>
+GPA: 3.98/4.0
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Current research
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+Cantonese phonetics, sociophonetic variation, and sound change, with a focus on the syllable-initial /n/–/l/ merger in Guangzhou Cantonese.
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Research experience
+
+**Undergraduate research assistant** · June 2023–May 2024<br>
+Bilingualism, Mind, and Brain Lab, University of California, Irvine<br>
+Principal investigator: Judith Kroll
+
+**Chinese regional accent perception** · January–May 2023<br>
+Mount Holyoke College · Supervisor: Mara Breen
+
+**Language and personality in Chinese–English bilinguals** · January–May 2022<br>
+Smith College · Supervisor: Katherine H. Clemans
+
+## Teaching experience
+
+**Cantonese conversation partner** · September 2022–December 2023<br>
+Five College Center for World Languages
+
+## Honors and awards
+
+- Phi Beta Kappa · May 2024
+- Department Award for Academic Excellence in Psychology · October 2022
+- Sarah Williston Scholar, Mount Holyoke College · October 2022
+
+## Skills
+
+**Research and programming:** Praat, R, Python, Java, SPSS, Datavyu, Excel<br>
+**Languages:** Chinese (native), Cantonese (native), English (fluent)
+
+## Contact
+
+[{{ site.author.email }}](mailto:{{ site.author.email }})
