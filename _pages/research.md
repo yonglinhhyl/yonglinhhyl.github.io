@@ -41,9 +41,3 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 - Designed and coded an online questionnaire using FindingFive and recruited 33 participants.
 - Found a consistent impact of F0 and an effect of dialect background on Chinese accent identification.
 
-
-## Research links
-
-- [Ann Bradlow](https://sites.northwestern.edu/annbradlow/)
-- [Speech Communication Research Group](https://sites.northwestern.edu/scrg/)
-- [Google Scholar]({{ site.author.googlescholar }})
