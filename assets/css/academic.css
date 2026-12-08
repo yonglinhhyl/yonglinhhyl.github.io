@@ -28,3 +28,6 @@ body{font-size:18px;line-height:1.7}a{color:#59358d}a:hover{color:#32175a}a:focu
   #main>.page .page__title{margin-top:0}
   .sidebar div.author__avatar{margin-left:0}
 }
+
+.sidebar .author__urls li,.sidebar .author__urls li a{font-size:20px;line-height:1.65}
+.sidebar .author__urls li{margin-bottom:0.45rem}
