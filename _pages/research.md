@@ -23,9 +23,8 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 
 ### Undergraduate Research Assistant, Bilingualism, Mind, and Brain Lab
 
-**June 2023–May 2024 · Irvine, CA**<br>
-School of Education, University of California, Irvine<br>
-Principal investigator: Judith Kroll
+<div class="cv-entry-row"><span>School of Education, University of California, Irvine</span><span class="cv-entry-right"><em>June 2023–May 2024</em></span></div>
+<div class="cv-entry-row"><span>Principal investigator: Judith Kroll</span><span class="cv-entry-right">Irvine, CA</span></div>
 
 - Researched heritage-speaker language switching and lexical entrainment in Chinese–English bilinguals with PhD students.
 - Conducted literature reviews on lexical entrainment and language switching.
@@ -34,9 +33,8 @@ Principal investigator: Judith Kroll
 
 ### The Influence of Segmental and Prosodic Information on the Perception of Chinese Regional Accents
 
-**January–May 2023 · South Hadley, MA**<br>
-Mount Holyoke College · Core member<br>
-Supervisor: Mara Breen
+<div class="cv-entry-row"><span>Mount Holyoke College · Core member</span><span class="cv-entry-right"><em>January–May 2023</em></span></div>
+<div class="cv-entry-row"><span>Supervisor: Mara Breen</span><span class="cv-entry-right">South Hadley, MA</span></div>
 
 - Conducted literature reviews of over 20 research articles and co-authored the research proposal and IRB application.
 - Recruited volunteers to record experimental materials and processed recordings into audio stimuli using Praat.
@@ -45,9 +43,8 @@ Supervisor: Mara Breen
 
 ### Cultural Differences in Personality: Language Effects on NEO-FFI Scores in Chinese–English Bilinguals
 
-**January–May 2022 · Northampton, MA**<br>
-Smith College · Core member<br>
-Supervisor: Katherine H. Clemans
+<div class="cv-entry-row"><span>Smith College · Core member</span><span class="cv-entry-right"><em>January–May 2022</em></span></div>
+<div class="cv-entry-row"><span>Supervisor: Katherine H. Clemans</span><span class="cv-entry-right">Northampton, MA</span></div>
 
 - Investigated whether Chinese–English bilinguals' extraversion scores on the NEO-FFI differed depending on questionnaire language.
 - Conducted literature reviews on context switching and cultural frame switching in bilinguals and co-authored the research proposal and IRB application.
