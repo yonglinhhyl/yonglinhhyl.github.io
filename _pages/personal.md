@@ -14,7 +14,6 @@ My research interests mainly focus on how to beg for more treats and ask for adv
 
 Thanks for reading my profile! Here are some photos of me hard at work:
 
-### Gallery
 
 <div class="sissel-gallery" aria-label="Sissel photo gallery">
   <a href="{{ '/images/sissel/e79cc04e1acea6eef6098fff2b96efed.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="View full photo: Sissel sitting on the kitchen floor"><img src="{{ '/images/sissel/e79cc04e1acea6eef6098fff2b96efed.jpg' | relative_url }}" alt="Sissel sitting on the kitchen floor" loading="lazy" decoding="async"></a>
