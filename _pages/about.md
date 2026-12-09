@@ -13,6 +13,8 @@ redirect_from:
   <p class="academic-name-reading">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p>
 </div>
 
+<p class="academic-kicker">LINGUISTICS · NORTHWESTERN UNIVERSITY</p>
+
 Hi there, I’m Yonglin Huang. I’m a third-year PhD student in the Department of Linguistics at Northwestern University, working with [Dr. Ann Bradlow](https://sites.northwestern.edu/annbradlow/) and a member of the [Speech Communication Research Group](https://sites.northwestern.edu/scrg/).
 
 My research explores language variation and change, with a particular interest in how language contact shapes sound patterns. As a native speaker of Cantonese from Guangzhou, I'm especially interested in phonetic variation across varieties of Cantonese in China and across generations, and the factors that shape this variation. I'm also interested in Cantonese-speaking communities overseas, and in how their sound patterns develop through contact with other languages while maintaining connections with varieties of Cantonese spoken in China.
