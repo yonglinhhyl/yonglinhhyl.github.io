@@ -96,3 +96,10 @@ html[data-theme="dark"] hr{border-color:#a59ab8}
 
 .page:has(.academic-name-details) .academic-kicker{text-align:center}
 .academic-name-reading{font-size:0.7rem}
+
+/* Full-frame responsive photo gallery on the Personal page. */
+.sissel-gallery{columns:3;column-gap:0.85rem;margin-top:1.25rem}
+.sissel-gallery>a{display:block;break-inside:avoid;margin:0 0 0.85rem;border-radius:10px;overflow:hidden;line-height:0}
+.page__content .sissel-gallery img{display:block;width:100%;height:auto;margin:0;border-radius:10px}
+.sissel-gallery>a:focus-visible{outline:3px solid var(--academic-purple);outline-offset:4px}
+@media(max-width:700px){.sissel-gallery{columns:1}}
