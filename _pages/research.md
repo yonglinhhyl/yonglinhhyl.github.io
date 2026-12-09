@@ -21,6 +21,10 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 
 ## Research experience
 
+<div class="research-experience" markdown="1">
+
+<section class="research-record" markdown="1">
+
 ### Undergraduate Research Assistant, Bilingualism, Mind, and Brain Lab
 
 <div class="cv-entry-row"><span>School of Education, University of California, Irvine</span><span class="cv-entry-right"><em>June 2023–May 2024</em></span></div>
@@ -30,6 +34,10 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 - Conducted literature reviews on lexical entrainment and language switching.
 - Cleaned and coded data from picture naming, verbal fluency, and picture matching and naming tasks for over 30 participants using Audacity, Excel, and Praat.
 - Completed phonetic analysis training, including IPA transcription of Spanish recordings and annotation in Praat.
+
+</section>
+
+<section class="research-record" markdown="1">
 
 ### The Influence of Segmental and Prosodic Information on the Perception of Chinese Regional Accents
 
@@ -41,3 +49,6 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 - Designed and coded an online questionnaire using FindingFive and recruited 33 participants.
 - Found a consistent impact of F0 and an effect of dialect background on Chinese accent identification.
 
+</section>
+
+</div>
