@@ -103,3 +103,7 @@ html[data-theme="dark"] hr{border-color:#a59ab8}
 .page__content .sissel-gallery img{display:block;width:100%;height:auto;margin:0;border-radius:10px}
 .sissel-gallery>a:focus-visible{outline:3px solid var(--academic-purple);outline-offset:4px}
 @media(max-width:700px){.sissel-gallery{columns:1}}
+
+/* Keep pronouns close to the author name. */
+.sidebar .author__name:has(+.author__pronouns){margin-bottom:0.08rem}
+.sidebar .author__pronouns{margin-top:0;margin-bottom:0.35rem;line-height:1.25}
