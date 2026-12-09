@@ -90,3 +90,6 @@ html[data-theme="dark"] hr{border-color:#a59ab8}
 .sidebar .author__urls .author__detail-text{min-width:0}
 .sidebar .author__urls li i{width:1.2em;margin:0;padding:0;text-align:center}
 @media(min-width:1024px){.sidebar .author__urls li.author__desktop{display:grid;grid-template-columns:1.2em minmax(0,1fr);column-gap:0.45em;align-items:baseline}}
+
+/* Center the homepage name and pronunciation block only. */
+.page:has(.academic-name-details) .page__title,.academic-name-details{text-align:center}
