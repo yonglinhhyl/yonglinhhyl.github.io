@@ -3,6 +3,7 @@ layout: single
 title: "Personal"
 permalink: /personal/
 author_profile: true
+sidebar_avatar: "505a547368808937dfbd8e15a887a1d6.jpg"
 ---
 
 ## Research Assistant
