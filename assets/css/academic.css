@@ -107,3 +107,24 @@ html[data-theme="dark"] hr{border-color:#a59ab8}
 /* Keep pronouns close to the author name. */
 .sidebar .author__name:has(+.author__pronouns){margin-bottom:0.08rem}
 .sidebar .author__pronouns{margin-top:0;margin-bottom:0.35rem;line-height:1.25}
+
+/* One smaller, readable type scale across the site. */
+html{font-size:16px}
+body{font-size:16px;line-height:1.6}
+.masthead__menu-item{font-size:15px}
+.academic-kicker{font-size:13px}
+.sidebar .author__bio{font-size:15px}
+.sidebar .author__urls li,.sidebar .author__urls li a{font-size:14px}
+.academic-name-reading{font-size:12px}
+.page__footer-copyright{font-size:13px}
+.page__content p{margin-bottom:1em}
+/* Research entries: clear title, quiet metadata and compact bullet spacing. */
+.research-record{margin:0 0 1.5rem;padding:0 0 1.25rem;border-bottom:1px solid #ddd8e7}
+.research-record:last-child{border-bottom:0;padding-bottom:0}
+.page__content .research-record h3{font-size:1.1rem;line-height:1.4;margin:0 0 0.55rem;font-weight:650}
+.research-record .cv-entry-row{font-size:0.94em;line-height:1.5}
+.research-record ul{margin:0.7rem 0 0;padding-left:1.2rem}
+.research-record li{line-height:1.55;margin-bottom:0.3rem;padding-left:0.1rem}
+.research-record li p{margin:0}
+html[data-theme="dark"] .research-record{border-color:#766d84}
+@media(max-width:700px){.research-record .cv-entry-row{grid-template-columns:minmax(0,1fr)}.research-record .cv-entry-right{justify-self:start!important;text-align:left!important}}
