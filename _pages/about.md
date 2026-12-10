@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-<div class="academic-name-details">
+<div id="about" class="academic-name-details">
   <p class="academic-chinese-name" lang="zh-Hans">黄咏霖</p>
   <p class="academic-name-reading">Wong4 Wing6 Lam4 · Huáng Yǒnglín</p>
 </div>
@@ -52,3 +52,16 @@ GPA: 3.98/4.0 · Magna cum laude
 The best way to reach me is by email at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 
+
+
+<section id="research" class="homepage-section">
+<h2>Research</h2>
+{% assign research_content_page = site.pages | where: "url", "/research/" | first %}
+{{ research_content_page.content | markdownify | replace: '<h3', '<h4' | replace: '</h3>', '</h4>' | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' }}
+</section>
+
+<section id="teaching" class="homepage-section">
+<h2>Teaching</h2>
+{% assign teaching_content_page = site.pages | where: "url", "/teaching/" | first %}
+{{ teaching_content_page.content | markdownify | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' }}
+</section>
