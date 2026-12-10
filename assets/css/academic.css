@@ -152,3 +152,11 @@ html[data-theme="dark"] .research-record{border-color:#766d84}
 .page__content .teaching-record h2{margin-top:1.5rem;margin-bottom:0.65rem}
 .teaching-courses,.teaching-details{padding-left:1.25rem;margin:0.7rem 0 0}
 .teaching-courses li,.teaching-details li{margin-bottom:0.35rem;line-height:1.6}
+
+/* One continuous academic homepage; Personal remains a separate page. */
+#about,#research,#teaching{scroll-margin-top:7rem}
+.homepage-section{margin-top:2.5rem;padding-top:0.5rem;min-width:0}
+.homepage-section>.academic-lead{margin-top:0.6rem}
+.page__content .homepage-section h3{font-size:1.2rem;margin-top:1.6rem;margin-bottom:0.65rem}
+.page__content .homepage-section h4{font-size:1.1rem;line-height:1.45;margin:0.8rem 0 0.55rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
