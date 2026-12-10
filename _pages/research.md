@@ -5,10 +5,6 @@ permalink: /research/
 author_profile: true
 ---
 
-<p class="academic-lead">Cantonese phonetics, variation, and sound change.</p>
-
-My current research centers on Guangzhou Cantonese, with a focus on consonantal variation and the relationship between phonetic realization and sound change. I use corpus-based analysis and close examination of speech recordings to study patterns within and across speakers.
-
 ## Current work
 <section class="current-research" markdown="1">
 
