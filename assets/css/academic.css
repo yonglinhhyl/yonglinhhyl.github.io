@@ -172,3 +172,15 @@ html[data-theme="dark"] .research-record{border-color:#766d84}
 .homepage-section .research-abstract p:first-child{margin-bottom:0.3rem}
 #research,#teaching{scroll-margin-top:8rem}
 @media(max-width:600px){.page__content>.homepage-section{margin-top:1.25rem}#research,#teaching{scroll-margin-top:7.5rem}}
+
+/* Consistent reading measure for titles, abstracts and experience entries. */
+.page__inner-wrap{max-width:80ch}
+.page__content,.homepage-section,.current-research,.research-experience,.research-record{max-width:100%;min-width:0}
+.research-abstract{max-width:none}
+.page__content>.homepage-section{margin-top:2.75rem}
+.page__content>.homepage-section>h2{margin:0 0 1rem}
+.page__content .homepage-section>h3{margin:1.25rem 0 0.65rem}
+.page__content .homepage-section h4,.current-research h3{white-space:normal;overflow-wrap:break-word;hyphens:none;max-width:100%;line-height:1.5}
+.research-abstract p{line-height:1.6}
+.research-record{padding-bottom:1rem;margin-bottom:1.35rem}
+@media(max-width:600px){.page__content>.homepage-section{margin-top:2.75rem}.page__inner-wrap{max-width:100%}}
