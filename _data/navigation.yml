@@ -1,9 +1,9 @@
 main:
   - title: "About"
-    url: /
+    url: /#about
   - title: "Research"
-    url: /research/
+    url: /#research
   - title: "Teaching"
-    url: /teaching/
+    url: /#teaching
   - title: "Personal"
     url: /personal/
