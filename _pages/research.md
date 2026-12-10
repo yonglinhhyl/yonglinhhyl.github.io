@@ -8,7 +8,7 @@ author_profile: true
 ## Current work
 <section class="current-research" markdown="1">
 
-### Beyond “Lazy Pronunciation”: Revisiting the Cantonese /n/-/l/ Merger Phenomenon through Language Contac
+### Beyond “Lazy Pronunciation”: Revisiting the Cantonese /n/-/l/ Merger Phenomenon through Language Contact
 
 <div class="research-abstract" markdown="1">
 
