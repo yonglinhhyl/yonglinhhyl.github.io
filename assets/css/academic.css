@@ -184,3 +184,10 @@ html[data-theme="dark"] .research-record{border-color:#766d84}
 .research-abstract p{line-height:1.6}
 .research-record{padding-bottom:1rem;margin-bottom:1.35rem}
 @media(max-width:600px){.page__content>.homepage-section{margin-top:2.75rem}.page__inner-wrap{max-width:100%}}
+
+/* Visible hierarchy: main section, subsection, then individual project. */
+.page__content>.homepage-section>h2{font-size:1.65rem;font-weight:700;border-bottom:2px solid var(--academic-purple);padding-bottom:0.55rem;margin-bottom:1.15rem}
+.page__content>.homepage-section>h3{font-size:1.2rem;font-weight:700;border-bottom:1px solid #c9c2d5;padding-bottom:0.45rem;margin-top:1.65rem;margin-bottom:0.9rem}
+.page__content>.homepage-section>h3:first-of-type{margin-top:1rem}
+.page__content .homepage-section .research-record h4,.page__content .homepage-section .current-research h4{font-size:1.08rem;font-weight:600;line-height:1.5;margin-top:0;margin-bottom:0.7rem}
+html[data-theme="dark"] .page__content>.homepage-section>h3{border-color:#9b8eae}
