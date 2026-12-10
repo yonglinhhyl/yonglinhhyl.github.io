@@ -10,10 +10,9 @@ author_profile: true
 My current research centers on Guangzhou Cantonese, with a focus on consonantal variation and the relationship between phonetic realization and sound change. I use corpus-based analysis and close examination of speech recordings to study patterns within and across speakers.
 
 ## Current work
-
 ### Beyond “Lazy Pronunciation”: Revisiting the Cantonese /n/-/l/ Merger Phenomenon through Language Contac
 
-**Abstract:**
+**Abstract:** <br>
 The Cantonese syllable-initial /n/-/l/ merger is often associated with Hong Kong and stigmatized as 'lazy pronunciation,' but its contemporary distribution and phonetic outcome remain unclear. We analyzed scripted speech from 34 speakers: 22 Guangzhou Cantonese (GZC) speakers spanning older and younger cohorts and 12 Hong Kong Cantonese (HKC) speakers. Younger GZC speakers merged significantly less than older GZC speakers (78.2% vs. 92.3%), reversing patterns reported in earlier work. A comparison restricted to overlapping birth years found no significant regional difference between GZC and HKC. Merged /n/ tokens were closer to canonical /l/ than to unmerged /n/ in F2-F1 spacing, yet their observed mean remained distinct from canonical /l/. The results establish the merger as cross-regional and phonetically incomplete. Greater contact with contrast-maintaining languages is one possible explanation for the age pattern, but exposure was observational and does not support a causal inference.
 
 **Approaches:** speech corpora, sound change, acoustic analysis
