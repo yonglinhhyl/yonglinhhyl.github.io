@@ -128,3 +128,27 @@ body{font-size:16px;line-height:1.6}
 .research-record li p{margin:0}
 html[data-theme="dark"] .research-record{border-color:#766d84}
 @media(max-width:700px){.research-record .cv-entry-row{grid-template-columns:minmax(0,1fr)}.research-record .cv-entry-right{justify-self:start!important;text-align:left!important}}
+
+/* All experience metadata adapts to the actual content width. */
+.page__content{container-type:inline-size}
+.page__content .cv-entry-row{grid-template-columns:minmax(0,1fr) fit-content(48%);gap:0.15rem 1rem}
+.page__content .cv-entry-row>span{min-width:0;white-space:normal;overflow-wrap:break-word}
+.page__content .cv-entry-right{max-width:100%}
+@container(max-width:650px){
+  .page__content .cv-entry-row{grid-template-columns:minmax(0,1fr);row-gap:0.1rem}
+  .page__content .cv-entry-row .cv-entry-right{justify-self:start!important;text-align:left!important}
+}
+@media(max-width:900px){
+  .page__content .cv-entry-row{grid-template-columns:minmax(0,1fr)}
+  .page__content .cv-entry-row .cv-entry-right{justify-self:start!important;text-align:left!important}
+}
+.page__content h3{overflow-wrap:break-word;hyphens:auto}
+.current-research{margin:0 0 1.5rem}
+.page__content .current-research h3{margin:0.85rem 0 0.75rem;font-size:1.15rem;line-height:1.45}
+.research-abstract{max-width:75ch}
+.research-abstract p{line-height:1.65}
+.research-abstract p:first-child{margin:0 0 0.2rem}
+.teaching-record{margin:0 0 1.5rem}
+.page__content .teaching-record h2{margin-top:1.5rem;margin-bottom:0.65rem}
+.teaching-courses,.teaching-details{padding-left:1.25rem;margin:0.7rem 0 0}
+.teaching-courses li,.teaching-details li{margin-bottom:0.35rem;line-height:1.6}
