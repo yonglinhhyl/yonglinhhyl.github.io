@@ -11,13 +11,12 @@ My current research centers on Guangzhou Cantonese, with a focus on consonantal 
 
 ## Current work
 
-### The /n/–/l/ merger in Guangzhou Cantonese
+### Beyond “Lazy Pronunciation”: Revisiting the Cantonese /n/-/l/ Merger Phenomenon through Language Contac
 
-I investigate the realization of syllable-initial /n/ and /l/ in Guangzhou Cantonese. This work combines automatic alignment with manual examination of recordings to distinguish actual lateral realizations from alignment errors and mismatches between speech and written prompts.
+**Abstract:**
+The Cantonese syllable-initial /n/-/l/ merger is often associated with Hong Kong and stigmatized as 'lazy pronunciation,' but its contemporary distribution and phonetic outcome remain unclear. We analyzed scripted speech from 34 speakers: 22 Guangzhou Cantonese (GZC) speakers spanning older and younger cohorts and 12 Hong Kong Cantonese (HKC) speakers. Younger GZC speakers merged significantly less than older GZC speakers (78.2% vs. 92.3%), reversing patterns reported in earlier work. A comparison restricted to overlapping birth years found no significant regional difference between GZC and HKC. Merged /n/ tokens were closer to canonical /l/ than to unmerged /n/ in F2-F1 spacing, yet their observed mean remained distinct from canonical /l/. The results establish the merger as cross-regional and phonetically incomplete. Greater contact with contrast-maintaining languages is one possible explanation for the age pattern, but exposure was observational and does not support a causal inference.
 
-A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate these patterns within broader discussions of Cantonese variation, sound change, and attitudes toward so-called “lazy pronunciation.”
-
-**Approaches:** speech corpora, phonetic annotation, acoustic analysis, and manual validation.
+**Approaches:** speech corpora, sound change, acoustic analysis
 
 ## Research experience
 
@@ -41,7 +40,7 @@ A comparative perspective on Guangzhou and Hong Kong Cantonese helps situate the
 
 ### The Influence of Segmental and Prosodic Information on the Perception of Chinese Regional Accents
 
-<div class="cv-entry-row"><span>Mount Holyoke College · Core member</span><span class="cv-entry-right"><em>January–May 2023</em></span></div>
+<div class="cv-entry-row"><span>Mount Holyoke College · Core member</span><span class="cv-entry-right"><em>January 2023–May 2023</em></span></div>
 <div class="cv-entry-row"><span>Supervisor: Mara Breen</span><span class="cv-entry-right">South Hadley, MA</span></div>
 
 - Conducted literature reviews of over 20 research articles and co-authored the research proposal and IRB application.
