@@ -191,3 +191,25 @@ html[data-theme="dark"] .research-record{border-color:#766d84}
 .page__content>.homepage-section>h3:first-of-type{margin-top:1rem}
 .page__content .homepage-section .research-record h4,.page__content .homepage-section .current-research h4{font-size:1.08rem;font-weight:600;line-height:1.5;margin-top:0;margin-bottom:0.7rem}
 html[data-theme="dark"] .page__content>.homepage-section>h3{border-color:#9b8eae}
+
+/* Shared subsection treatment for Research and Teaching: a restrained side accent. */
+.page__content>.homepage-section>h3,
+.page__content .homepage-section .teaching-record>h3,
+.page__content .teaching-record>h2{
+  font-size:1.2rem;font-weight:650;line-height:1.4;
+  border-bottom:0;border-left:3px solid var(--academic-purple);
+  padding:0.1rem 0 0.1rem 0.65rem;
+  margin:1.5rem 0 0.9rem;
+}
+html[data-theme="dark"] .page__content>.homepage-section>h3{border-bottom:0;border-left-color:var(--academic-purple)}
+.page__content>.homepage-section>h3:first-of-type,
+.page__content .homepage-section>.teaching-record:first-of-type>h3{margin-top:1rem}
+.teaching-record{margin:0 0 1.35rem;padding:0 0 1rem}
+.teaching-record .cv-entry-row{font-size:0.94em;line-height:1.5}
+.teaching-record ul{margin:0.7rem 0 0;padding-left:1.2rem}
+.teaching-record li{line-height:1.55;margin-bottom:0.3rem;padding-left:0.1rem}
+/* Justify prose while retaining intentional name and metadata alignment. */
+.page__content p{text-align:justify;hyphens:auto;overflow-wrap:break-word}
+.page__content .academic-name-details p,
+.page__content .academic-kicker{text-align:center;hyphens:none}
+.page__content .academic-lead{text-align:left;hyphens:none}
