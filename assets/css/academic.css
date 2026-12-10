@@ -160,3 +160,15 @@ html[data-theme="dark"] .research-record{border-color:#766d84}
 .page__content .homepage-section h3{font-size:1.2rem;margin-top:1.6rem;margin-bottom:0.65rem}
 .page__content .homepage-section h4{font-size:1.1rem;line-height:1.45;margin:0.8rem 0 0.55rem}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* Avoid compounded heading and section margins on the continuous homepage. */
+.page__content>.homepage-section{margin-top:1.5rem;padding-top:0;display:flow-root}
+.page__content>.homepage-section>h2{margin:0 0 0.85rem;padding-bottom:0.45rem;line-height:1.3}
+.page__content>.homepage-section>h3{margin-top:1.2rem}
+.page__content>.homepage-section>h3:first-of-type{margin-top:0.9rem}
+.page__content>.homepage-section>.academic-lead{margin-top:0;margin-bottom:0.75rem}
+.homepage-section .current-research h4{margin-top:0.6rem;line-height:1.45}
+.homepage-section .research-abstract{margin-top:0.65rem}
+.homepage-section .research-abstract p:first-child{margin-bottom:0.3rem}
+#research,#teaching{scroll-margin-top:8rem}
+@media(max-width:600px){.page__content>.homepage-section{margin-top:1.25rem}#research,#teaching{scroll-margin-top:7.5rem}}
